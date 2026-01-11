@@ -1,0 +1,7 @@
+{
+  "imap_server": "imap.gmail.com",
+  "imap_port": 993,
+  "username": "your_email@example.com",
+  "password": "your_app_password",
+  "use_ssl": true
+}
